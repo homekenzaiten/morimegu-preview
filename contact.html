@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>見学予約・資料請求・ご相談｜宮城・仙台の木の家 森のめぐみ工房【リニューアル デザイン案】</title>
+<meta name="description" content="モデルハウスの見学予約、カタログ請求、家づくりのご相談はこちら。">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sub.css">
+</head>
+<body>
+<div class="grain"></div><div class="progress"></div>
+<div class="sample">DESIGN SAMPLE｜下層ページ</div>
+<header class="hd">
+  <a class="logo" href="index.html" aria-label="森のめぐみ工房 トップ"><img src="img/logo.png" alt="森のめぐみ工房"></a>
+  <nav aria-label="メインメニュー"><a href="lineup.html"><span data-en="LINEUP">商品と価格</span></a><a href="works.html"><span data-en="WORKS">施工事例</span></a><a href="modelhouse.html"><span data-en="MODEL HOUSE">モデルハウス</span></a><a href="flow.html"><span data-en="FLOW">家づくりの流れ</span></a><a href="staff.html"><span data-en="STAFF">スタッフ</span></a><a href="company.html"><span data-en="COMPANY">会社案内</span></a></nav>
+  <a class="tel" href="tel:0222381381">022-238-1381</a>
+  <a class="rsv" href="contact.html">見学予約</a>
+  <button class="burger" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="drawer">
+  <a href="index.html">トップ<small>HOME</small></a><a href="lineup.html">商品と価格<small>LINEUP</small></a><a href="works.html">施工事例<small>WORKS</small></a><a href="modelhouse.html">モデルハウス<small>MODEL HOUSE</small></a><a href="flow.html">家づくりの流れ<small>FLOW</small></a><a href="staff.html">スタッフ<small>STAFF</small></a><a href="company.html">会社案内<small>COMPANY</small></a><a href="contact.html">見学予約・資料請求<small>CONTACT</small></a>
+  <a class="dtel" href="tel:0222381381">022-238-1381</a>
+</div>
+<main>
+<section class="ph">
+  <div class="bg" style="background-image:url(img/c_3.jpg)"></div>
+  <div class="in">
+    <p class="crumb"><a href="index.html">HOME</a> ／ CONTACT</p>
+    <div class="en" data-sp aria-hidden="true">CONTACT</div>
+    <h1>見学予約・資料請求</h1>
+    <p class="lead">モデルハウスの見学予約、カタログのご請求、家づくりのご相談。どんなことでもお気軽にどうぞ。</p>
+  </div>
+  
+</section>
+
+<section class="sec tight">
+  <div class="ctabs rv" role="group" aria-label="お問い合わせの種類">
+    <button type="button" data-k="visit"><small>RESERVATION</small><b>見学・来場予約</b><span>モデルハウスを体感</span></button>
+    <button type="button" data-k="catalog"><small>CATALOG</small><b>カタログ請求</b><span>無料でお届けします</span></button>
+    <button type="button" data-k="talk"><small>CONSULTATION</small><b>家づくり相談</b><span>資金・土地・間取り</span></button>
+  </div>
+  <form class="form rv" id="form" novalidate>
+    <input type="hidden" id="ftype" name="type">
+    <div class="fr" data-only="visit"><label class="l" for="f-mh">見学したい場所<em>必須</em></label><select id="f-mh"><option>泉区小角モデルハウス（3棟）</option><option>古城3丁目モデルハウス</option><option>わたしたちの家 体験館</option><option>岩沼早股モデルハウス</option><option>石巻前谷地モデルハウス</option><option>おまかせ</option></select></div>
+    <div class="fr" data-only="visit talk"><label class="l" for="f-d1">ご希望日時<em>必須</em></label><div><div class="two"><input type="date" id="f-d1" aria-label="第1希望日"><select aria-label="時間帯"><option>10:00〜</option><option>13:00〜</option><option>15:00〜</option><option>17:00〜</option></select></div><p class="hint">第2希望はご要望欄にお書きください。</p></div></div>
+    <div class="fr" data-only="catalog"><label class="l">ほしい資料<em class="o">任意</em></label><div class="opt"><label><input type="checkbox" checked> 総合カタログ</label><label><input type="checkbox"> 杜の家</label><label><input type="checkbox"> しんみんか</label><label><input type="checkbox"> ひらや</label><label><input type="checkbox"> 施工事例集</label></div></div>
+    <div class="fr" data-only="talk"><label class="l">ご相談の内容<em class="o">任意</em></label><div class="opt"><label><input type="checkbox"> 資金計画・ローン</label><label><input type="checkbox"> 土地探し</label><label><input type="checkbox"> 間取り</label><label><input type="checkbox"> リフォーム</label><label><input type="checkbox"> 補助金</label></div></div>
+    <div class="fr" data-only="visit catalog talk"><label class="l" for="f-name">お名前<em>必須</em></label><input type="text" id="f-name" placeholder="例）森野 めぐみ" autocomplete="name"></div>
+    <div class="fr" data-only="visit catalog talk"><label class="l" for="f-tel">電話番号<em>必須</em></label><input type="tel" id="f-tel" placeholder="例）090-1234-5678" autocomplete="tel"></div>
+    <div class="fr" data-only="visit catalog talk"><label class="l" for="f-mail">メールアドレス<em>必須</em></label><input type="email" id="f-mail" placeholder="例）mail@example.jp" autocomplete="email"></div>
+    <div class="fr" data-only="catalog"><label class="l" for="f-zip">ご住所<em>必須</em></label><div><div class="two"><input type="text" id="f-zip" placeholder="郵便番号" autocomplete="postal-code"><span></span></div><input type="text" style="margin-top:10px" placeholder="都道府県・市区町村・番地" autocomplete="street-address" aria-label="住所"></div></div>
+    <div class="fr" data-only="visit catalog talk"><label class="l">ご検討の段階<em class="o">任意</em></label><div class="opt"><label><input type="radio" name="stage"> 情報収集中</label><label><input type="radio" name="stage"> 1年以内に建てたい</label><label><input type="radio" name="stage"> 土地はある</label><label><input type="radio" name="stage"> 土地を探している</label></div></div>
+    <div class="fr" data-only="visit catalog talk"><label class="l" for="f-msg">ご要望・ご質問<em class="o">任意</em></label><textarea id="f-msg" placeholder="ご家族の人数、気になっていることなど、なんでもどうぞ。"></textarea></div>
+    <div class="fsend"><label class="agree"><input type="checkbox" checked> 個人情報の取り扱いに同意する</label><button class="btn b1" type="submit">見学を予約する <span>→</span></button><p class="note" style="margin-top:14px">※ デザイン見本のため、実際には送信されません。</p></div>
+  </form>
+  <div class="thanks" role="status"><b>THANK YOU</b><h3>お申し込みありがとうございます</h3><p>担当者より、2営業日以内にご連絡いたします。<br>（デザイン見本のため、実際には送信されていません）</p><p style="margin-top:26px"><a class="btn b2" href="index.html">トップへ戻る</a></p></div>
+  <div class="side3">
+    <div class="rv"><h3>お電話でも受け付けています</h3><a class="tl2" href="tel:0222381381">022-238-1381</a><p>8:30〜19:00（要確認）</p></div>
+    <div class="rv"><h3>無理な営業はいたしません</h3><p>ご見学・資料請求のあとに、しつこいお電話をすることはありません。</p></div>
+    <div class="rv"><h3>モデルハウスは予約制</h3><p>おひとりずつ、ゆっくりご案内します。お子さま連れも歓迎です。</p></div>
+  </div>
+</section>
+<nav class="next" aria-label="前後のページ"><a href="company.html"><span class="bg" style="background-image:url(img/f_miyawood.jpg)"></span><small>← PREV</small><b>COMPANY</b><span>会社案内</span></a><a href="lineup.html"><span class="bg" style="background-image:url(img/lu_mori.jpg)"></span><small>NEXT →</small><b>LINEUP</b><span>商品と価格</span></a></nav>
+</main>
+<footer>
+  <div class="top">
+    <div><div class="logo"><img src="img/logo.png" alt="森のめぐみ工房"></div><address>株式会社森のめぐみ工房<br>〒983-0038 宮城県仙台市宮城野区新田4丁目33番8号<br>TEL 022-238-1381 ／ FAX 022-238-1380</address></div>
+    <div class="cols">
+      <div><h4>STORY</h4><ul><li><a href="index.html#story">木の家の良さ</a></li><li><a href="company.html#chain">森から家まで</a></li><li><a href="lineup.html#grade">性能・断熱・耐震</a></li><li><a href="flow.html#faq">保証・アフター</a></li></ul></div>
+      <div><h4>LINEUP</h4><ul><li><a href="lineup.html#mori">杜の家</a></li><li><a href="lineup.html#shinminka">しんみんか</a></li><li><a href="lineup.html#hiraya">ひらや</a></li><li><a href="lineup.html#free">フリープラン</a></li><li><a href="index.html#check">家づくり診断</a></li></ul></div>
+      <div><h4>VISIT</h4><ul><li><a href="works.html">施工事例</a></li><li><a href="works.html#voice">お客様の声</a></li><li><a href="modelhouse.html">モデルハウス</a></li><li><a href="flow.html">家づくりの流れ</a></li><li><a href="flow.html#faq">よくある質問</a></li></ul></div>
+      <div><h4>COMPANY</h4><ul><li><a href="company.html">会社案内</a></li><li><a href="staff.html">スタッフ紹介</a></li><li><a href="contact.html">見学予約・資料請求</a></li><li><a href="#">採用情報</a></li></ul></div>
+    </div>
+  </div>
+  <div class="copy"><span>建設業許可 宮城県知事許可(般-7)12009号 ／ 宅地建物取引業 宮城県知事(5)第5243号</span><span>© <span id="yr"></span> Mori no Megumi Kobo</span></div>
+</footer>
+<div class="spbar"><a class="r" href="contact.html?type=visit">見学予約</a><a href="contact.html?type=catalog">資料請求</a><a class="t" href="tel:0222381381">TEL</a></div>
+<script src="js/sub.js"></script>
+</body>
+</html>
